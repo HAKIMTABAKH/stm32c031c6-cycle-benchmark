@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo1",
+      "top": 214.8,
+      "left": 201.6,
+      "attrs": {}
+    },
+    { "type": "wokwi-led", "id": "led1", "top": 63.6, "left": 551, "attrs": { "color": "green" } },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 140.4,
+      "left": 570.2,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 99.95,
+      "left": 451.2,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 176.75,
+      "left": 451.2,
+      "attrs": { "value": "330" }
+    },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -6.17, "left": 83.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "nucleo1:PA5", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "led1:A", "green", [ "v0" ] ],
+    [ "led1:C", "nucleo1:GND.1", "black", [ "v0" ] ],
+    [ "nucleo1:PA6", "r2:1", "red", [ "v0" ] ],
+    [ "r2:2", "led2:A", "red", [ "v0" ] ],
+    [ "led2:C", "nucleo1:GND.1", "black", [ "v0" ] ],
+    [ "lcd1:VSS", "nucleo1:GND.1", "black", [] ],
+    [ "lcd1:VDD", "nucleo1:5V", "red", [] ],
+    [ "lcd1:V0", "nucleo1:GND.1", "black", [] ],
+    [ "lcd1:RW", "nucleo1:GND.1", "black", [] ],
+    [ "lcd1:A", "nucleo1:5V", "red", [] ],
+    [ "lcd1:K", "nucleo1:GND.1", "black", [] ],
+    [ "lcd1:RS", "nucleo1:PA0", "green", [] ],
+    [ "lcd1:E", "nucleo1:PA1", "green", [] ],
+    [ "lcd1:D4", "nucleo1:PA4", "blue", [] ],
+    [ "lcd1:D5", "nucleo1:PA7", "blue", [] ],
+    [ "lcd1:D6", "nucleo1:PA8", "blue", [] ],
+    [ "lcd1:D7", "nucleo1:PA9", "blue", [] ]
+  ],
+  "dependencies": {}
+}

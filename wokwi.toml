@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'Debug/BenchC031.elf'
+elf = 'Debug/BenchC031.elf'

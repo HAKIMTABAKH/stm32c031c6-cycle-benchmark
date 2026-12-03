@@ -1,0 +1,15 @@
+T1_sum_C_O0,46408
+T1_sum_C_O2,12470
+T2_int_add,50
+T2_int_mul,50
+T3_int_div,706
+T3_shift,38
+T4_float_mul,1312
+T5_byte_O0,46142
+T5_byte_O2,15482
+T5_word_O2,3962
+T5_memcpy,18578
+T6_sum_C_O2,12470
+T6_sum_ASM,12446
+T6_sum_ASM4,5558
+T7_nop_x100,1196
